@@ -13,6 +13,7 @@ Navigation of the map is provided via the combo box at the lower left corner of 
 
 ##Retrieving Data
 Retrieving data is fairly simple. 
+
 1. Select a location on the map
 2. Enter the date range for which you'd like to retrieve data
 3. Select the NOAA product you'd like to retrieve
