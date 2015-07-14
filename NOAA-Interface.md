@@ -16,7 +16,7 @@ Retrieving data is fairly simple.
 
 1. Select a location on the map
 2. Enter the date range for which you'd like to retrieve data
-3. Select the NOAA product you'd like to retrieve
+3. Select the NOAA product you'd like to retrieve. Note that some products are not available at all stations.
 4. Select the units and datum for the specified product. Note that some datums are not available at all stations. An error will be displayed if a product is not available. 
 5. Press "Plot" or the Enter/Return key to begin the data retrieval 
 
