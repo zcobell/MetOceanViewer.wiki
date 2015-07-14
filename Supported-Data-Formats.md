@@ -1,5 +1,3 @@
-#Supported Data Formats
-
 ## IMEDS
 **Extension:** ".imeds"
 
