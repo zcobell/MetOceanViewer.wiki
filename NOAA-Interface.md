@@ -1,5 +1,3 @@
-#NOAA Interface
-
 ##Introduction
 The interface to the NOAA data is not dissimilar from the interface found on the NOAA CO-OPS website, however, the code can perform two additional functions: 
 
