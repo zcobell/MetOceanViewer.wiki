@@ -3,9 +3,9 @@ The USGS interface displays all locations within the U.S. that contain surface w
 
 There are three options for data type provided via radio buttons:  
 
-1. Instantaneous Data - Data from the prior 120 days
-2. Historic Data - Archived data that can go back greater than 120 days
-3. Daily Data - Daily average values
+1. **Instantaneous Data** - Data from the prior 120 days
+2. **Historic Data** - Archived data that can go back greater than 120 days
+3. **Daily Data** - Daily average values
 
 ##Navigation
 Navigation of the map is provided via the combo box at the lower left corner of the screen. This combo box can parse addresses, location names, points of interest, or just about anything you'd ask from a Google Maps query. A selection list of U.S. states is provided for convenience. 
