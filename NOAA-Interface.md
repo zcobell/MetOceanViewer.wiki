@@ -16,7 +16,8 @@ Retrieving data is fairly simple.
 2. Enter the date range for which you'd like to retrieve data
 3. Select the NOAA product you'd like to retrieve. Note that some products are not available at all stations.
 4. Select the units and datum for the specified product. Note that some datums are not available at all stations. An error will be displayed if a product is not available. 
-5. Press "Plot" or the Enter/Return key to begin the data retrieval 
+5. Press "Plot" or the Enter/Return key to begin the data retrieval  
+6. Once the plot has been generated, you may choose to zoom in on a specific area of the plot by clicking and dragging the mouse over the plot
 
 ##Saving Plots
 When saving the plots of the data, two options are provided. 
