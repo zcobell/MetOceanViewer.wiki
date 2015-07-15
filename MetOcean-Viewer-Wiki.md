@@ -1,5 +1,3 @@
-#MetOceanViewer
-
 Welcome to the documentation for MetOceanViewer.
 
 ##Table of Contents
