@@ -1,1 +1,2 @@
-#Session Files
+# What is a session file?
+Session files are netCDF formatted data files that store the current state of the time series plotting interface. Files are stored with relative paths so that they may be easily moved from computer to computer.
