@@ -13,6 +13,8 @@ Navigation of the map is provided via the combo box at the lower left corner of 
 ##Retrieving Data
 Retrieving data in the USGS interface is slightly different than within the NOAA interface. When a station, date range, and data retrieval type are selected, the user should press the "Fetch" button. When the download has finished, the "Product" combo box will populate with the available data parameters at the station. The plot will update each time a new data product is selected.
 
+Once the plot has been generated, you may choose to zoom in on a specific area of the plot by clicking and dragging the mouse over the plot
+
 ##Saving Plots
 When saving the plots of the data, two options are provided. 
 
